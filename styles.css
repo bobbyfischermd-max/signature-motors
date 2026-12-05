@@ -363,3 +363,49 @@ figure.photo .cap{padding:10px 14px 12px;font-size:.7rem;letter-spacing:.16em;te
 .kit-list{list-style:none;padding:0;margin:16px 0 0}
 .kit-list li{padding:10px 0;border-bottom:1px solid var(--line);font-size:.95rem}
 .kit-list li:first-child{border-top:1px solid var(--line)}
+
+/* ===== 2026-12-05: M / S / SR engine programme — restrained red accent ===== */
+:root{--red:#a3201f;--red-2:#c4373a;--red-dk:#5b1514}
+.st-na{color:#8a857c;border-color:#3a3835;background:rgba(138,133,124,.06)}
+.st-conc{color:#d98b8b;border-color:#5b1514;background:rgba(163,32,31,.08)}
+.more-nav{max-height:calc(100vh - 110px);overflow:auto}
+.stripes{display:block;height:9px;margin:0 0 18px;border-top:2px solid var(--red);border-bottom:2px solid var(--red);width:64px;opacity:.95}
+.brand-statement{padding:84px 0;background:linear-gradient(180deg,#0b0b0c,#0e0a0a);border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center}
+.brand-statement h2.tier-line{font-family:var(--display);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:clamp(1.15rem,3.2vw,1.9rem);margin:0 0 14px;color:#f3eee4}
+.brand-statement h2.tier-line b{color:var(--brass-2);font-weight:700}
+.brand-statement h2.tier-line:nth-of-type(3) b{color:var(--red-2)}
+.brand-statement .signoff{margin-top:30px;letter-spacing:.34em;font-size:.78rem;color:var(--brass);text-transform:uppercase}
+.tier-grid{display:grid;gap:18px;grid-template-columns:1fr;margin-top:26px}
+@media(min-width:900px){.tier-grid{grid-template-columns:repeat(3,1fr)}}
+.tier-card{position:relative;background:linear-gradient(180deg,#131315,#0d0d0f);border:1px solid var(--line);border-top:3px solid var(--brass-dk);border-radius:12px;padding:26px 24px}
+.tier-card.t-s{border-top-color:var(--brass-2)}
+.tier-card.t-sr{border-top-color:var(--red)}
+.tier-card .code{font:600 2.6rem/1 var(--display);letter-spacing:.06em;color:var(--brass-2)}
+.tier-card.t-sr .code{color:var(--red-2)}
+.tier-card .word{font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);margin:6px 0 12px}
+.tier-card h3{margin:0 0 10px;font-size:1.3rem}
+.tier-card p{color:#cfc9bd;margin:0 0 10px;font-size:.98rem}
+.tier-card .btn-row{margin-top:14px}
+.tier-strip{border:1px solid var(--line);border-left:3px solid var(--red);background:#0f0f11;padding:14px 18px;margin:0 0 4px;font-size:.95rem;color:#d5cfc4}
+.tier-strip b{color:var(--brass-2);letter-spacing:.06em}
+.spec-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px;grid-template-columns:1fr}
+@media(min-width:760px){.spec-list{grid-template-columns:1fr 1fr}}
+.spec-list li{position:relative;padding:8px 0 8px 22px;border-bottom:1px solid #1f1f22;color:#d2ccc1;font-size:.97rem}
+.spec-list li:before{content:"";position:absolute;left:0;top:17px;width:10px;height:1px;background:var(--brass)}
+.spec-list.red li:before{background:var(--red-2);height:2px}
+.listing-grid{display:grid;gap:18px;grid-template-columns:1fr;margin-top:24px}
+@media(min-width:900px){.listing-grid{grid-template-columns:1fr 1fr}}
+.listing{background:linear-gradient(180deg,#131315,#0d0d0f);border:1px solid var(--line);border-radius:12px;padding:22px 22px 20px}
+.listing.sr{border-top:3px solid var(--red)}
+.listing.s{border-top:3px solid var(--brass-2)}
+.listing.m{border-top:3px solid var(--brass-dk)}
+.listing h3{margin:0 0 4px;font-size:1.5rem;letter-spacing:.04em}
+.listing .sub{color:var(--muted);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+.listing .kv{margin:12px 0 14px}
+.listing .btn-row{margin-top:8px}
+.cat-table td.code,.cat-table th.code{white-space:nowrap}
+.cat-table .none{color:#7c776e;font-style:italic}
+.ol-flag{display:inline-block;font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--red-2);border:1px solid var(--red-dk);padding:4px 9px;border-radius:999px;margin-bottom:12px}
+.target-box{border:1px solid var(--red-dk);background:rgba(163,32,31,.06);border-radius:10px;padding:16px 20px;margin-top:18px}
+.target-box h4{margin:0 0 8px;font:600 .74rem/1 var(--font);letter-spacing:.22em;text-transform:uppercase;color:var(--red-2)}
+.callband .btn .ph-num{color:#141210;font-weight:700}
